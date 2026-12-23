@@ -1,5 +1,7 @@
 # 🎨 Yuantou Image Studio MCP Server (`yuantou-image-studio-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yitanwang60-bot-yuantou-image-studio-mcp-04efc1a2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yitanwang60-bot-yuantou-image-studio-mcp-04efc1a2)
+
 > **Zero-dependency MCP server** to generate & edit commercial 1K/2K images directly inside **Claude Code, Cursor, Windsurf, Cline, and OpenCode** — using **Nano Banana Pro 2K, GPT Image 2.6, Doubao Seedream 5.5, and Flux 3** on a **pay-per-image basis from `$0.18`/image** (no monthly subscription required, automatic `$0` refund on failure).
 
 🌐 **Browser Web Studio (No Code Needed)**: https://yuantouapi.com/studio (Global mirror: https://apiyuantou.com/studio)  
