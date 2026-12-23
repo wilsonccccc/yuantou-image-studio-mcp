@@ -1,0 +1,31 @@
+{
+  "name": "yuantou-image-studio-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for Claude Code, Cursor, Cline & Codex to generate & edit 1K/2K images with Nano Banana Pro, GPT Image 2.6, Seedream 5.5, and Flux 3 from $0.18/image (pay-as-you-go, 0% USDT, no monthly subscription).",
+  "type": "module",
+  "bin": {
+    "yuantou-image-studio-mcp": "./index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "codex",
+    "image-generation",
+    "nano-banana",
+    "gpt-image",
+    "flux",
+    "seedream",
+    "ai-image"
+  ],
+  "homepage": "https://yuantouapi.com/studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yitanwang60-bot/yuantou-image-studio-mcp.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
